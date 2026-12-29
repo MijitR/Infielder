@@ -1,2 +1,73 @@
 # Infielder
 A Single Layer Convolution -- Defeating Layer-wise reductive processes.
+
+
+Currently Trains on Simple Lights Out Boards getting into more complexity per thousand efficient solves.
+
+
+
+<code>
+
+      final int PADDING = 0;
+      final int inputSideLength = 5 + 2 * PADDING;
+        
+      final int[][] featureSizes = new int[][]{
+        new int[] {
+                1,2,3,4,5,
+                2,3,4,5,
+                2,3,4,5,
+                2,3,4,5,
+                2,3,4,5,
+                3,3,3,1,
+            },
+            new int[] {
+                9,9,9,9,9,9,9,9,9,
+                9,9,9,9,9,9,9,9,9,
+                9,9,9,9,9,
+            }
+        };
+
+        final Activation[][] featureActivations = new Activation[][]{
+            new Activation[] {
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU
+            },
+            new Activation[] {
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,ELU,
+                ELU,ELU,ELU,
+            },
+        };
+
+        final ExtractionTrait[] traits = new ExtractionTrait[] {
+            Convolutional,
+            Local
+        };
+
+        final int[] affineSizes = new int[] {
+            State.WIDTH*State.HEIGHT
+        };
+
+        final Activation[] affineActivations = new Activation[] {
+            Sigmoid
+        };
+  
+        final Infielder fielder
+            = new Infielder(inputSideLength,
+                featureSizes, featureActivations,
+                    affineSizes, affineActivations,
+                        traits);
+
+
+</code>
