@@ -71,3 +71,8 @@ Currently Trains on Simple Lights Out Boards getting into more complexity per th
 
 
 </code>
+
+
+
+P.S. --> This project is old. I'm sorry for the delays in knowing how to get myself out there.
+The project was built on and is compatible with Java 6.
