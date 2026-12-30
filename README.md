@@ -17,9 +17,19 @@ even more difficult to right the wrongs being spoken.
 
 I have no interest in furthering a relationship, nor were or are we married.
 
-I was never abusive. It pains me to hear that allegations like this have come across other people's radar.
+I was never abusive. It pains me to hear that allegations like this have come across other peoples radar.
 
 I have documented libel. I will not allow you to ruin my life further.
+
+I have also suffered physical assault and battery from this relationship ending.
+
+I was not made aware of any problems in the relationship until I arrived home from out of town to an empty place.
+
+If anybody can reach out and inform me as to what has taken place, please do.
+
+I have never been given an answer. I have text messages and more.
+
+I encourage a subpoena to the phone carriers.
 )
 
 
