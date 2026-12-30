@@ -17,7 +17,7 @@ even more difficult to right the wrongs being spoken.
 
 I have no interest in furthering a relationship, nor were or are we married.
 
-I was never abusive. It pains me to hear that allegations like this have come across other peoples radar.
+I was never abusive to anything but my work, like robocode, hopechess, and others as I worked diligently on them. Never abusive to a person. It pains me to hear that allegations like this have come across other peoples radar.
 
 I have documented libel. I will not allow you to ruin my life further.
 
