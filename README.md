@@ -10,7 +10,7 @@ However, if it is the case that anybody I have ever dated has wound up with this
 that I DID NOT voluntarily give her this work. It was one of my favorite projects. We were in a relationship that went south
 in 'secret.' If there was litigation, I should have been involved. You cannot do things like this.
 
-I hope you the best in your own endeavors, but you may not say I gave this to you prior to posting it here.
+I hope you the best in your own endeavors, but you may not say I gave this (OR ANY OTHER WORK) to you prior to posting it here.
 
 I have been accused of horrible things, but not to my face. It is thus difficult to tell what is honestly being said, and
 even more difficult to right the wrongs being spoken.
