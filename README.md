@@ -32,13 +32,8 @@ Currently Trains on Simple Lights Out Boards getting into more complexity per th
                 ELU,ELU,ELU,ELU,
                 ELU,ELU,ELU,ELU,
                 ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU,
                 ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU,ELU,ELU,
-                ELU,ELU,ELU
+                ELU,ELU,ELU,ELU,ELU
             },
             new Activation[] {
                 ELU,ELU,ELU,ELU,
