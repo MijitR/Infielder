@@ -5,6 +5,24 @@ A Single Layer Convolution -- Defeating Layer-wise reductive processes.
 Currently Trains on Simple Lights Out Boards getting into more complexity per thousand efficient solves.
 
 
+(I have a bunch of errant stuff going on subaudibly in my head and a tenuous understanding of my situation.
+However, if it is the case that anybody I have ever dated has wound up with this work, I want to make it plainly evident
+that I DID NOT voluntarily give her this work. It was one of my favorite projects. We were in a relationship that went south
+in 'secret.' If there was litigation, I should have been involved. You cannot do things like this.
+
+I hope you the best in your own endeavors, but you may not say I gave this to you prior to posting it here.
+
+I have been accused of horrible things, but not to my face. It is thus difficult to tell what is honestly being said, and
+even more difficult to right the wrongs being spoken.
+
+I have no interest in furthering a relationship, nor were or are we married.
+
+I was never abusive. It pains me to hear that allegations like this have come across other people's radar.
+
+I have documented libel. I will not allow you to ruin my life further.
+)
+
+
 
 <code>
 
