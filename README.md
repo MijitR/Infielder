@@ -6,7 +6,7 @@ Currently Trains on Simple Lights Out Boards getting into more complexity per th
 
 I hope you the best in your own endeavors, but you may not say I gave this (OR ANY OTHER WORK) to you prior to posting it here.
 
-Will update with a training regimen from a different approach soon. Probably as I posted on medium at [https://medium.com/how-to-play-lights-out-with-a-neural-network-in-java](https://medium.com/@rwhildreth/how-to-play-lights-out-with-a-neural-network-in-java-e934d83ee1fb?sharedUserId=rwhildreth)
+Will update with a training regimen from a different approach soon. Probably as I posted on medium at [How To Play Lights Out With A Neural Network](https://medium.com/@rwhildreth/how-to-play-lights-out-with-a-neural-network-in-java-e934d83ee1fb?sharedUserId=rwhildreth)
 
 
 
